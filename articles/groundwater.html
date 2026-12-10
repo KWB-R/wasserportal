@@ -69,7 +69,7 @@
                         <h4 data-toc-skip class="author">Michael
 Rustler</h4>
             
-            <h4 data-toc-skip class="date">2026-11-16</h4>
+            <h4 data-toc-skip class="date">2026-12-10</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/KWB-R/wasserportal/blob/master/vignettes/groundwater.Rmd" class="external-link"><code>vignettes/groundwater.Rmd</code></a></small>
       <div class="d-none name"><code>groundwater.Rmd</code></div>
@@ -108,12 +108,12 @@ Rustler</h4>
 </h2>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">stations_list</span> <span class="op">&lt;-</span> <span class="fu">wasserportal</span><span class="fu">::</span><span class="fu"><a href="../reference/get_stations.html">get_stations</a></span><span class="op">(</span>type <span class="op">=</span> <span class="st">"list"</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Importing 10 station overviews from Wasserportal Berlin ... ok. (7.89 secs)</span></span>
+<span><span class="co">#&gt; Importing 10 station overviews from Wasserportal Berlin ... ok. (15.67 secs)</span></span>
 <span></span>
 <span><span class="va">is_gw</span> <span class="op">&lt;-</span> <span class="fu">stringr</span><span class="fu">::</span><span class="fu"><a href="https://stringr.tidyverse.org/reference/str_detect.html" class="external-link">str_detect</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">stations_list</span><span class="op">)</span>, <span class="st">"groundwater"</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">files</span> <span class="op">&lt;-</span> <span class="fu">wasserportal</span><span class="fu">::</span><span class="fu"><a href="../reference/list_masters_data_to_csv.html">list_masters_data_to_csv</a></span><span class="op">(</span><span class="va">stations_list</span><span class="op">[</span><span class="va">is_gw</span><span class="op">]</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Writing 'stations_groundwater_level.csv' ... ok. (0.12 secs) </span></span>
+<span><span class="co">#&gt; Writing 'stations_groundwater_level.csv' ... ok. (0.14 secs) </span></span>
 <span><span class="co">#&gt; Writing 'stations_groundwater_quality.csv' ... ok. (0.01 secs)</span></span></code></pre></div>
 <p>The following groundwater master data <code>.csv</code> files are
 available for download:</p>
@@ -138,11 +138,11 @@ available for download:</p>
 <span>  stations_list <span class="op">=</span> <span class="va">stations_list</span>, </span>
 <span>  debug <span class="op">=</span> <span class="cn">TRUE</span></span>
 <span><span class="op">)</span></span>
-<span><span class="co">#&gt; Importing 'groundwater.level' data (1/2) ... ok. (11.82 mins) </span></span>
-<span><span class="co">#&gt; Importing 'groundwater.quality' data (2/2) ... ok. (2.60 mins)</span></span>
+<span><span class="co">#&gt; Importing 'groundwater.level' data (1/2) ... ok. (11.47 mins) </span></span>
+<span><span class="co">#&gt; Importing 'groundwater.quality' data (2/2) ... ok. (2.56 mins)</span></span>
 <span></span>
 <span><span class="va">files</span> <span class="op">&lt;-</span> <span class="fu">wasserportal</span><span class="fu">::</span><span class="fu"><a href="../reference/list_timeseries_data_to_zip.html">list_timeseries_data_to_zip</a></span><span class="op">(</span><span class="va">gw_data_list</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Writing 'groundwater_level.zip' ... ok. (17.77 secs) </span></span>
+<span><span class="co">#&gt; Writing 'groundwater_level.zip' ... ok. (13.35 secs) </span></span>
 <span><span class="co">#&gt; Writing 'groundwater_quality.zip' ... ok. (1.66 secs)</span></span>
 <span></span>
 <span><span class="va">files</span></span>
@@ -155,17 +155,17 @@ available for download:</p>
 <span>  <span class="fu">dplyr</span><span class="fu">::</span><span class="fu"><a href="https://dplyr.tidyverse.org/reference/arrange.html" class="external-link">arrange</a></span><span class="op">(</span><span class="fu">dplyr</span><span class="fu">::</span><span class="fu"><a href="https://dplyr.tidyverse.org/reference/desc.html" class="external-link">desc</a></span><span class="op">(</span><span class="va">.data</span><span class="op">$</span><span class="va">n</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="co">#&gt;                 Parameter   Einheit       n</span></span>
 <span><span class="co">#&gt;                    &lt;char&gt;    &lt;char&gt;   &lt;int&gt;</span></span>
-<span><span class="co">#&gt;   1:             GW-Stand m ü. NHN) 8749756</span></span>
+<span><span class="co">#&gt;   1:             GW-Stand m ü. NHN) 8770421</span></span>
 <span><span class="co">#&gt;   2:              Chlorid     mg/l]    9608</span></span>
 <span><span class="co">#&gt;   3:              Kalzium     mg/l]    9607</span></span>
 <span><span class="co">#&gt;   4:               Sulfat     mg/l]    9603</span></span>
 <span><span class="co">#&gt;   5:            Magnesium     mg/l]    9595</span></span>
 <span><span class="co">#&gt;  ---                                       </span></span>
-<span><span class="co">#&gt; 251:    Tetrachlorethylen     µg/l]       2</span></span>
-<span><span class="co">#&gt; 252:      Trichlorethylen     µg/l]       2</span></span>
-<span><span class="co">#&gt; 253:             Cyclamat     µg/l]       1</span></span>
-<span><span class="co">#&gt; 254: Gesamtmineralisation     mg/l]       1</span></span>
-<span><span class="co">#&gt; 255:         gelöstes CO2     mg/l]       1</span></span></code></pre></div>
+<span><span class="co">#&gt; 269:    Tetrachlorethylen     µg/l]       2</span></span>
+<span><span class="co">#&gt; 270:      Trichlorethylen     µg/l]       2</span></span>
+<span><span class="co">#&gt; 271:             Cyclamat     µg/l]       1</span></span>
+<span><span class="co">#&gt; 272: Gesamtmineralisation     mg/l]       1</span></span>
+<span><span class="co">#&gt; 273:         gelöstes CO2     mg/l]       1</span></span></code></pre></div>
 <p>The following groundwater data <code>.zip</code> files are available
 for download:</p>
 <ul>
@@ -188,7 +188,7 @@ options). Note: includes also surface monitoring stations!</p></li>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/KWB-R/wasserportal" class="external-link">wasserportal</a></span><span class="op">)</span></span>
 <span></span>
-<span><span class="va">stations_crosstable</span> <span class="op">&lt;-</span> <span class="fu">jsonlite</span><span class="fu">::</span><span class="fu"><a href="https://jeroen.r-universe.dev/jsonlite/reference/fromJSON.html" class="external-link">fromJSON</a></span><span class="op">(</span><span class="va">urls</span><span class="op">$</span><span class="va">stations_crosstable</span><span class="op">)</span></span>
+<span><span class="va">stations_crosstable</span> <span class="op">&lt;-</span> <span class="fu">jsonlite</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/jsonlite/man/fromJSON.html" class="external-link">fromJSON</a></span><span class="op">(</span><span class="va">urls</span><span class="op">$</span><span class="va">stations_crosstable</span><span class="op">)</span></span>
 <span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/str.html" class="external-link">str</a></span><span class="op">(</span><span class="va">stations_crosstable</span><span class="op">)</span></span>
 <span><span class="co">#&gt; 'data.frame':    1116 obs. of  12 variables:</span></span>
@@ -235,8 +235,8 @@ single data frame:</p>
 <span><span class="op">}</span></span>
 <span></span>
 <span><span class="co">### GW levels</span></span>
-<span><span class="va">gwl_master</span> <span class="op">&lt;-</span> <span class="fu">jsonlite</span><span class="fu">::</span><span class="fu"><a href="https://jeroen.r-universe.dev/jsonlite/reference/fromJSON.html" class="external-link">fromJSON</a></span><span class="op">(</span><span class="va">urls</span><span class="op">$</span><span class="va">stations_gwl_meta</span><span class="op">)</span></span>
-<span><span class="va">gwl_data</span> <span class="op">&lt;-</span> <span class="fu">jsonlite</span><span class="fu">::</span><span class="fu"><a href="https://jeroen.r-universe.dev/jsonlite/reference/fromJSON.html" class="external-link">fromJSON</a></span><span class="op">(</span><span class="va">urls</span><span class="op">$</span><span class="va">stations_gwl_data</span><span class="op">)</span> <span class="op"><a href="../reference/pipe.html">%&gt;%</a></span>  </span>
+<span><span class="va">gwl_master</span> <span class="op">&lt;-</span> <span class="fu">jsonlite</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/jsonlite/man/fromJSON.html" class="external-link">fromJSON</a></span><span class="op">(</span><span class="va">urls</span><span class="op">$</span><span class="va">stations_gwl_meta</span><span class="op">)</span></span>
+<span><span class="va">gwl_data</span> <span class="op">&lt;-</span> <span class="fu">jsonlite</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/jsonlite/man/fromJSON.html" class="external-link">fromJSON</a></span><span class="op">(</span><span class="va">urls</span><span class="op">$</span><span class="va">stations_gwl_data</span><span class="op">)</span> <span class="op"><a href="../reference/pipe.html">%&gt;%</a></span>  </span>
 <span>  <span class="fu">site_number_to_character</span><span class="op">(</span><span class="op">)</span> <span class="op"><a href="../reference/pipe.html">%&gt;%</a></span> </span>
 <span>  <span class="fu">left_join_by_site</span><span class="op">(</span><span class="va">gwl_master</span><span class="op">)</span></span>
 <span></span>
@@ -259,8 +259,8 @@ single data frame:</p>
 <span><span class="co">#&gt;  $ Hochwert_UTM_33_N             : chr  "5831712" "5831712" "5831712" "5831712" ...</span></span>
 <span></span>
 <span><span class="co">### GW quality (all available parameters!)</span></span>
-<span><span class="va">gwq_master</span> <span class="op">&lt;-</span> <span class="fu">jsonlite</span><span class="fu">::</span><span class="fu"><a href="https://jeroen.r-universe.dev/jsonlite/reference/fromJSON.html" class="external-link">fromJSON</a></span><span class="op">(</span><span class="va">urls</span><span class="op">$</span><span class="va">stations_gwq_meta</span><span class="op">)</span></span>
-<span><span class="va">gwq_data</span> <span class="op">&lt;-</span> <span class="fu">jsonlite</span><span class="fu">::</span><span class="fu"><a href="https://jeroen.r-universe.dev/jsonlite/reference/fromJSON.html" class="external-link">fromJSON</a></span><span class="op">(</span><span class="va">urls</span><span class="op">$</span><span class="va">stations_gwq_data</span><span class="op">)</span> <span class="op"><a href="../reference/pipe.html">%&gt;%</a></span>  </span>
+<span><span class="va">gwq_master</span> <span class="op">&lt;-</span> <span class="fu">jsonlite</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/jsonlite/man/fromJSON.html" class="external-link">fromJSON</a></span><span class="op">(</span><span class="va">urls</span><span class="op">$</span><span class="va">stations_gwq_meta</span><span class="op">)</span></span>
+<span><span class="va">gwq_data</span> <span class="op">&lt;-</span> <span class="fu">jsonlite</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/jsonlite/man/fromJSON.html" class="external-link">fromJSON</a></span><span class="op">(</span><span class="va">urls</span><span class="op">$</span><span class="va">stations_gwq_data</span><span class="op">)</span> <span class="op"><a href="../reference/pipe.html">%&gt;%</a></span>  </span>
 <span>  <span class="fu">site_number_to_character</span><span class="op">(</span><span class="op">)</span> <span class="op"><a href="../reference/pipe.html">%&gt;%</a></span> </span>
 <span>  <span class="fu">left_join_by_site</span><span class="op">(</span><span class="va">gwq_master</span><span class="op">)</span></span>
 <span></span>

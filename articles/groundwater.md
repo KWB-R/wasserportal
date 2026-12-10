@@ -32,12 +32,12 @@ cat_file_enumeration <- function(base_url, files) {
 ``` r
 
 stations_list <- wasserportal::get_stations(type = "list")
-#> Importing 10 station overviews from Wasserportal Berlin ... ok. (7.89 secs)
+#> Importing 10 station overviews from Wasserportal Berlin ... ok. (15.67 secs)
 
 is_gw <- stringr::str_detect(names(stations_list), "groundwater")
 
 files <- wasserportal::list_masters_data_to_csv(stations_list[is_gw])
-#> Writing 'stations_groundwater_level.csv' ... ok. (0.12 secs) 
+#> Writing 'stations_groundwater_level.csv' ... ok. (0.14 secs) 
 #> Writing 'stations_groundwater_quality.csv' ... ok. (0.01 secs)
 ```
 
@@ -64,11 +64,11 @@ gw_data_list <- wasserportal::get_groundwater_data(
   stations_list = stations_list, 
   debug = TRUE
 )
-#> Importing 'groundwater.level' data (1/2) ... ok. (11.82 mins) 
-#> Importing 'groundwater.quality' data (2/2) ... ok. (2.60 mins)
+#> Importing 'groundwater.level' data (1/2) ... ok. (11.47 mins) 
+#> Importing 'groundwater.quality' data (2/2) ... ok. (2.56 mins)
 
 files <- wasserportal::list_timeseries_data_to_zip(gw_data_list)
-#> Writing 'groundwater_level.zip' ... ok. (17.77 secs) 
+#> Writing 'groundwater_level.zip' ... ok. (13.35 secs) 
 #> Writing 'groundwater_quality.zip' ... ok. (1.66 secs)
 
 files
@@ -81,17 +81,17 @@ gw_data_list %>%
   dplyr::arrange(dplyr::desc(.data$n))
 #>                 Parameter   Einheit       n
 #>                    <char>    <char>   <int>
-#>   1:             GW-Stand m ü. NHN) 8749756
+#>   1:             GW-Stand m ü. NHN) 8770421
 #>   2:              Chlorid     mg/l]    9608
 #>   3:              Kalzium     mg/l]    9607
 #>   4:               Sulfat     mg/l]    9603
 #>   5:            Magnesium     mg/l]    9595
 #>  ---                                       
-#> 251:    Tetrachlorethylen     µg/l]       2
-#> 252:      Trichlorethylen     µg/l]       2
-#> 253:             Cyclamat     µg/l]       1
-#> 254: Gesamtmineralisation     mg/l]       1
-#> 255:         gelöstes CO2     mg/l]       1
+#> 269:    Tetrachlorethylen     µg/l]       2
+#> 270:      Trichlorethylen     µg/l]       2
+#> 271:             Cyclamat     µg/l]       1
+#> 272: Gesamtmineralisation     mg/l]       1
+#> 273:         gelöstes CO2     mg/l]       1
 ```
 
 The following groundwater data `.zip` files are available for download:
