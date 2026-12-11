@@ -3393,6 +3393,19 @@
     "Hochwert_UTM_33_N": "5814886"
   },
   {
+    "Nummer": "796",
+    "Bezirk": "Neukölln",
+    "Betreiber": "Senat",
+    "Auspraegung": "GW-Stand, tagesaktuell",
+    "Grundwasserleiter": "Hauptgrundwasserleiter (GWL 1.3 + 2)",
+    "Gelaendeoberkante_GOK_m_ue_NHN": "34.18",
+    "Rohroberkante_m_ue_NHN": "34.67",
+    "Filteroberkante_m_u_GOK": "19.62",
+    "Filterunterkante_m_u_GOK": "20.62",
+    "Rechtswert_UTM_33_N": "395810",
+    "Hochwert_UTM_33_N": "5814535"
+  },
+  {
     "Nummer": "797",
     "Bezirk": "Neukölln",
     "Betreiber": "Senat",
@@ -9202,6 +9215,19 @@
     "Filterunterkante_m_u_GOK": "72.50",
     "Rechtswert_UTM_33_N": "397324",
     "Hochwert_UTM_33_N": "5831708"
+  },
+  {
+    "Nummer": "8215",
+    "Bezirk": "Pankow",
+    "Betreiber": "Senat",
+    "Auspraegung": "GW-Stand",
+    "Grundwasserleiter": "Tertiäre GW-Leiter (GWL 4)",
+    "Gelaendeoberkante_GOK_m_ue_NHN": "51.26",
+    "Rohroberkante_m_ue_NHN": "52.72",
+    "Filteroberkante_m_u_GOK": "100.00",
+    "Filterunterkante_m_u_GOK": "102.00",
+    "Rechtswert_UTM_33_N": "397325",
+    "Hochwert_UTM_33_N": "5831709"
   },
   {
     "Nummer": "8221",
