@@ -19,7 +19,7 @@ on the Wasserportal:
 ``` r
 
 stations <- wasserportal::get_stations(type = c("list", "crosstable"))
-#> Importing 10 station overviews from Wasserportal Berlin ... ok. (6.30 secs)
+#> Importing 10 station overviews from Wasserportal Berlin ... ok. (7.06 secs)
 str(stations, 2)
 #> List of 2
 #>  $ overview_list:List of 10
@@ -113,7 +113,7 @@ these links:
 
 urls <- stations$overview_list$groundwater.level$stammdaten_link
 stations_gwl_master <- wasserportal::get_wasserportal_masters_data(urls)
-#> Importing master data for 894 stations from Wasserportal Berlin ... ok. (7.51 mins)
+#> Importing master data for 894 stations from Wasserportal Berlin ... ok. (7.82 mins)
 ```
 
 This is how the resulting table `stations_gwl_master` looks like:
