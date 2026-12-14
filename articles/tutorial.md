@@ -19,7 +19,7 @@ on the Wasserportal:
 ``` r
 
 stations <- wasserportal::get_stations(type = c("list", "crosstable"))
-#> Importing 10 station overviews from Wasserportal Berlin ... ok. (12.50 secs)
+#> Importing 10 station overviews from Wasserportal Berlin ... ok. (9.81 secs)
 str(stations, 2)
 #> List of 2
 #>  $ overview_list:List of 10
@@ -113,7 +113,7 @@ these links:
 
 urls <- stations$overview_list$groundwater.level$stammdaten_link
 stations_gwl_master <- wasserportal::get_wasserportal_masters_data(urls)
-#> Importing master data for 894 stations from Wasserportal Berlin ... ok. (15.01 mins)
+#> Importing master data for 894 stations from Wasserportal Berlin ... ok. (10.45 mins)
 ```
 
 This is how the resulting table `stations_gwl_master` looks like:
@@ -178,10 +178,10 @@ g1 <- gwl_classified_only %>%
 plotly::ggplotly(g1)
 ```
 
-78.71 percent of all considered 808 groundwater level monitoring
+77.94 percent of all considered 798 groundwater level monitoring
 stations containing `classification` data (out of 894 provided by
 SenWeb) indicate `below normal` (extrem niedrig, sehr niedrig, niedrig)
-groundwater levels. However, only 78.71 percent are indicate
+groundwater levels. However, only 77.94 percent are indicate
 `above normal` (hoch, sehr hoch, extrem hoch) groundwater levels.
 
 #### 2. Trend Classification Map
@@ -358,7 +358,7 @@ below:
 stations_gwq_master <- wasserportal::get_wasserportal_masters_data(
   master_urls = stations_gwq$stammdaten_link
 )
-#> Importing master data for 208 stations from Wasserportal Berlin ... ok. (3.26 mins)
+#> Importing master data for 208 stations from Wasserportal Berlin ... ok. (2.61 mins)
 ```
 
 The master data of groundwater quality stations is also available in
