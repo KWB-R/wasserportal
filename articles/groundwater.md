@@ -32,7 +32,7 @@ cat_file_enumeration <- function(base_url, files) {
 ``` r
 
 stations_list <- wasserportal::get_stations(type = "list")
-#> Importing 10 station overviews from Wasserportal Berlin ... ok. (6.16 secs)
+#> Importing 10 station overviews from Wasserportal Berlin ... ok. (10.84 secs)
 
 is_gw <- stringr::str_detect(names(stations_list), "groundwater")
 
@@ -64,12 +64,12 @@ gw_data_list <- wasserportal::get_groundwater_data(
   stations_list = stations_list, 
   debug = TRUE
 )
-#> Importing 'groundwater.level' data (1/2) ... ok. (10.85 mins) 
-#> Importing 'groundwater.quality' data (2/2) ... ok. (2.55 mins)
+#> Importing 'groundwater.level' data (1/2) ... ok. (11.46 mins) 
+#> Importing 'groundwater.quality' data (2/2) ... ok. (3.98 mins)
 
 files <- wasserportal::list_timeseries_data_to_zip(gw_data_list)
-#> Writing 'groundwater_level.zip' ... ok. (13.79 secs) 
-#> Writing 'groundwater_quality.zip' ... ok. (1.28 secs)
+#> Writing 'groundwater_level.zip' ... ok. (15.19 secs) 
+#> Writing 'groundwater_quality.zip' ... ok. (1.32 secs)
 
 files
 #> [1] "groundwater_level.zip"   "groundwater_quality.zip"
@@ -79,19 +79,19 @@ gw_data_list %>%
   dplyr::bind_rows() %>% 
   dplyr::count(Parameter, Einheit) %>% 
   dplyr::arrange(dplyr::desc(.data$n))
-#>                 Parameter   Einheit       n
-#>                    <char>    <char>   <int>
-#>   1:             GW-Stand m ü. NHN) 8778725
-#>   2:              Chlorid     mg/l]    9608
-#>   3:              Kalzium     mg/l]    9607
-#>   4:               Sulfat     mg/l]    9603
-#>   5:            Magnesium     mg/l]    9595
-#>  ---                                       
-#> 269:    Tetrachlorethylen     µg/l]       2
-#> 270:      Trichlorethylen     µg/l]       2
-#> 271:             Cyclamat     µg/l]       1
-#> 272: Gesamtmineralisation     mg/l]       1
-#> 273:         gelöstes CO2     mg/l]       1
+#>                       Parameter   Einheit       n
+#>                          <char>    <char>   <int>
+#>   1:                   GW-Stand m ü. NHN) 8779322
+#>   2:                    Chlorid     mg/l]    9391
+#>   3:                    Kalzium     mg/l]    9390
+#>   4:                     Sulfat     mg/l]    9386
+#>   5:                  Magnesium     mg/l]    9378
+#>  ---                                             
+#> 268:            Trichlorethylen     µg/l]       2
+#> 269: Tris(2-chlorethyl)phosphat     µg/l]       2
+#> 270:                    p,p-DDA     µg/l]       2
+#> 271:       Gesamtmineralisation     mg/l]       1
+#> 272:               gelöstes CO2     mg/l]       1
 ```
 
 The following groundwater data `.zip` files are available for download:
