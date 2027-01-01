@@ -32,14 +32,14 @@
 Source:
 [`DESCRIPTION`](https://github.com/KWB-R/wasserportal/blob/master/DESCRIPTION)
 
-Sonnenberg H, Rustler M (2026). *wasserportal: R Package with Functions
+Sonnenberg H, Rustler M (2027). *wasserportal: R Package with Functions
 for Scraping Data of Wasserportal Berlin*. R package version 0.7.0,
 <https://github.com/KWB-R/wasserportal>.
 
     @Manual{,
       title = {wasserportal: R Package with Functions for Scraping Data of Wasserportal Berlin},
       author = {Hauke Sonnenberg and Michael Rustler},
-      year = {2026},
+      year = {2027},
       note = {R package version 0.7.0},
       url = {https://github.com/KWB-R/wasserportal},
     }
